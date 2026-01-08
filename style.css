@@ -1,0 +1,9 @@
+#box{
+    width:300px;
+    border:2px solid black;
+   /* white-space:nowrap;*/
+    /*overflow:hidden;*/
+   /* white-space:pre;*/
+   /* white-space:pre-line;*/
+   white-space:pre-wrap;
+}
